@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fábia Fernandes - Bem Estar e Terapias</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+    <header>
+        <div>
+            <img src="./img/logo.png" alt="">
+        </div>
+        <div class="links">
+            <a href="#topo">Início</a>
+            <a href="#beneficios">Serviços</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </div>
+    </header>
+    <section class="hero" id="topo">
+        <div class="hero-content">
+            <img src="./img/logo.png" alt="logo">
+            <h1>Bem-vinda ao seu momento de bem-estar</h1>
+            <p>Massoterapia, Reiki, Estética e Depilação Íntima em um ambiente acolhedor e profissional</p>
+            <a href="https://wa.me/5534992045375" target="_blank" class="btn">Agende pelo WhatsApp</a>
+        </div>
+    </section>
+
+    <section class="beneficios" id="beneficios">
+        <h2>Transforme seu corpo e sua energia</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="./img/massagem.jpg" alt="Massagem">
+                <h3>Massagem Relaxante</h3>
+                <p>Alívio imediato do estresse, dores musculares e tensão corporal.</p>
+                <button onclick="openModal('modal1')">Saiba mais</button>
+            </div>
+            <div class="card">
+                <img src="./img/reiki-cromoteraia.jpg" alt="Reiki">
+                <h3>Reiki e Cromoterapia</h3>
+                <p>Equilibre seus chakras, renove sua energia e sinta mais leveza no dia a dia.</p>
+                <button onclick="openModal('modal2')">Saiba mais</button>
+            </div>
+            <div class="card">
+                <img src="./img/depilação.jpg" alt="Depilação">
+                <h3>Depilação Íntima</h3>
+                <p>Procedimento delicado, com higiene e conforto total para você.</p>
+                <button onclick="openModal('modal3')">Saiba mais</button>
+            </div>
+            <div class="card">
+                <img src="./img/terapia-holistica.jpg" alt="Terapia Holística">
+                <h3>Terapia Holística</h3>
+                <p>Cuidado integral com corpo, mente e emoções para bem-estar duradouro.</p>
+                <button onclick="openModal('modal4')">Saiba mais</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modais explicativos -->
+    <div id="modal1" class="modal">
+        <div class="modal-content"><span class="close-modal" onclick="closeModal('modal1')">&times;</span>
+            <h3>Massagem Relaxante</h3>
+            <p>Técnica terapêutica que proporciona alívio de dores, relaxamento muscular e melhora da circulação
+                sanguínea. Ideal para combater o estresse e promover bem-estar.</p>
+        </div>
+    </div>
+    <div id="modal2" class="modal">
+        <div class="modal-content"><span class="close-modal" onclick="closeModal('modal2')">&times;</span>
+            <h3>Reiki e Cromoterapia</h3>
+            <p>Tratamentos energéticos que utilizam a imposição de mãos e cores para equilibrar chakras e restaurar a
+                energia vital do corpo e da mente.</p>
+        </div>
+    </div>
+    <div id="modal3" class="modal">
+        <div class="modal-content"><span class="close-modal" onclick="closeModal('modal3')">&times;</span>
+            <h3>Depilação Íntima</h3>
+            <p>Depilação profissional com atenção ao conforto, higiene e discrição. Utilizamos técnicas seguras e
+                produtos de alta qualidade para resultados suaves e duradouros.</p>
+        </div>
+    </div>
+    <div id="modal4" class="modal">
+        <div class="modal-content"><span class="close-modal" onclick="closeModal('modal4')">&times;</span>
+            <h3>Terapia Holística</h3>
+            <p>Abordagem terapêutica que trata corpo, mente e espírito de forma integrada, utilizando técnicas como
+                aromaterapia, toque energético e alinhamento emocional.</p>
+        </div>
+    </div>
+
+    <section class="sobre">
+        <h2>Quem cuida de você</h2>
+        <p>Sou <strong>Fábia Fernandes</strong>, terapeuta com mais de 7 anos de experiência em terapias integrativas e
+            estética. Meu propósito é proporcionar cuidado, equilíbrio e autoestima para mulheres que merecem se sentir
+            bem todos os dias.</p>
+
+    </section>
+
+    <section id="contato" class="contato">
+        <h2>Agende seu atendimento</h2>
+        <p>Localizada em <strong>Belo Horizonte - MG</strong><br>Atendimentos com hora marcada</p>
+        <a href="https://wa.me/5534992045375" target="_blank" class="btn-whatsapp">Falar no WhatsApp</a>
+    </section>
+
+    <footer>
+        <nav>
+            <a href="#topo">Início</a>
+            <a href="#beneficios">Serviços</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <p>&copy; 2025 Fábia Fernandes - Bem Estar e Terapias</p>
+    </footer>
+
+    <a href="https://wa.me/5534992045375" target="_blank"><img src="./img/logo-zap.png" alt="zap" class="zap"></a>
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
